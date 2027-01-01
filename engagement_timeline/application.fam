@@ -1,0 +1,12 @@
+App(
+    appid="engagement_timeline",
+    name="Engagement Timeline",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="engagement_timeline_app",
+    stack_size=3 * 1024,
+    fap_category="Utilidades",
+    fap_version="1.0",
+    fap_description="Reune los logs de la carpeta del cliente (engagement.log + field_notes.txt) en un unico timeline_<fecha>.md con las secciones Eventos y Notas. Solo lectura.",
+    fap_author="Jose (Red Team)",
+    fap_icon="engagement_timeline.png",
+)

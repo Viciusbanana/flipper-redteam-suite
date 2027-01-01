@@ -1,0 +1,12 @@
+App(
+    appid="pin_finder",
+    name="Pin Finder",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="pin_finder_app",
+    stack_size=2 * 1024,
+    fap_category="Hardware",
+    fap_version="1.0",
+    fap_description="Diagnostico de pines GPIO: lee el nivel logico de cada pin del header y estima VCC/GND/actividad (TX/datos). Solo lectura. Pentest hardware autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="pin_finder.png",
+)

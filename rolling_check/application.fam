@@ -1,0 +1,12 @@
+App(
+    appid="rolling_check",
+    name="Rolling Check",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="rolling_check_app",
+    stack_size=3 * 1024,
+    fap_category="SubGHz",
+    fap_version="1.0",
+    fap_description="Analiza un .sub guardado y dice si el mando usa codigo rodante (KeeLoq, Security+ 2.0...) o fijo (Princeton, CAME...). Solo lectura de ficheros. Pentest fisico autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="rolling_check.png",
+)

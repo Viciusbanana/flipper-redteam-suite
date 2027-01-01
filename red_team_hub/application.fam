@@ -1,0 +1,13 @@
+App(
+    appid="red_team_hub",
+    name="RedTeam Hub",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="red_team_hub_app",
+    stack_size=2 * 1024,
+    fap_category="Tools",
+    fap_version="1.0",
+    fap_description="Lanzador unico de la suite de pentest: 6 familias en un solo menu en espanol, lanza apps propias y nativas de Momentum. Uso bajo contrato / RoE.",
+    fap_author="Jose (Red Team)",
+    fap_icon="red_team_hub.png",
+    # fap_icon_assets="images",
+)

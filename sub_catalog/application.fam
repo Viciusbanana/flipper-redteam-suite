@@ -1,0 +1,12 @@
+App(
+    appid="sub_catalog",
+    name="Sub Catalog",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="sub_catalog_app",
+    stack_size=3 * 1024,
+    fap_category="SubGHz",
+    fap_version="1.0",
+    fap_description="Indexa los .sub guardados en /ext/subghz: frecuencia, protocolo y si es fijo o rodante (no replicable). Genera un indice .md. Solo lectura.",
+    fap_author="Jose (Red Team)",
+    fap_icon="sub_catalog.png",
+)

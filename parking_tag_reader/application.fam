@@ -1,0 +1,12 @@
+App(
+    appid="parking_tag_reader",
+    name="Parking Tag Reader",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="parking_tag_reader_app",
+    stack_size=2 * 1024,
+    fap_category="NFC",
+    fap_version="1.0",
+    fap_description="Lee e identifica tarjetas/llaveros de parking 125 kHz (EM4100, etc.), da el UID y valora el riesgo de clonado. Solo lectura. Pentest fisico autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="parking_tag_reader.png",
+)

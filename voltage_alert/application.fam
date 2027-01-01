@@ -1,0 +1,12 @@
+App(
+    appid="voltage_alert",
+    name="Voltage Alert",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="voltage_alert_app",
+    stack_size=2 * 1024,
+    fap_category="Hardware",
+    fap_version="0.9",
+    fap_description="Lee el voltaje de un pin GPIO (ADC) y avisa si supera un umbral. ORIENTATIVO: canal ADC y calibracion a confirmar en banco. Max 3.3V directo. Pentest autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="voltage_alert.png",
+)

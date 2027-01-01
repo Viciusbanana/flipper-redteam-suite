@@ -1,0 +1,12 @@
+App(
+    appid="card_diff",
+    name="Card Diff",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="card_diff_app",
+    stack_size=3 * 1024,
+    fap_category="NFC",
+    fap_version="1.0",
+    fap_description="Compara dos capturas guardadas (.nfc o .sub) linea a linea y resalta las diferencias. Util para ver que cambia entre dos lecturas. Solo lectura.",
+    fap_author="Jose (Red Team)",
+    fap_icon="card_diff.png",
+)

@@ -1,0 +1,12 @@
+App(
+    appid="ducky_preflight",
+    name="Ducky PreFlight",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="ducky_preflight_app",
+    stack_size=3 * 1024,
+    fap_category="USB",
+    fap_version="1.0",
+    fap_description="Valida un script BadUSB (.txt de /ext/badusb) ANTES de usarlo: comprueba comandos, distribucion de teclado y resume lo que hara. No teclea nada: solo revisa. Pentest fisico autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="ducky_preflight.png",
+)

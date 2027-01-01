@@ -1,0 +1,12 @@
+App(
+    appid="nfc_inventory",
+    name="NFC Inventory",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="nfc_inventory_app",
+    stack_size=3 * 1024,
+    fap_category="NFC",
+    fap_version="1.0",
+    fap_description="Cataloga los .nfc guardados en /ext/nfc: tipo de dispositivo y UID. Genera un indice .md para el informe. Solo lectura.",
+    fap_author="Jose (Red Team)",
+    fap_icon="nfc_inventory.png",
+)

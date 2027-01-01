@@ -1,0 +1,22 @@
+# uFBT / fbt build artifacts
+*.fap
+*.fap.debug
+*.elf
+*.map
+*.o
+*.d
+dist/
+build/
+.ufbt/
+_build/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc

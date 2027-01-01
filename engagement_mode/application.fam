@@ -1,0 +1,13 @@
+App(
+    appid="engagement_mode",
+    name="Engagement Mode",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="engagement_mode_app",
+    stack_size=4 * 1024,
+    fap_category="Utilidades",
+    fap_version="1.0",
+    fap_description="Modo Rules of Engagement: arma la sesion de auditoria, aisla logs por cliente en /ext/audits y da feedback LED/vibro. Pentest fisico autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="engagement_mode.png",
+    # fap_icon_assets="images",          # Descomentar si se compilan assets de imagen
+)

@@ -1,0 +1,13 @@
+App(
+    appid="roe_guard",
+    name="RoE Guard",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="roe_guard_app",
+    stack_size=4 * 1024,
+    fap_category="Utilidades",
+    fap_version="1.0",
+    fap_description="Guardian de autorizacion de la suite: fase PASIVA/ACTIVA y habilitacion de PoC por familia, con confirmacion RoE y estado compartido. Pentest fisico autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="roe_guard.png",
+    # fap_icon_assets="images",
+)

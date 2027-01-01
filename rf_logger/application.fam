@@ -1,0 +1,12 @@
+App(
+    appid="rf_logger",
+    name="RF Logger",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="rf_logger_app",
+    stack_size=2 * 1024,
+    fap_category="SubGHz",
+    fap_version="1.0",
+    fap_description="Escanea en vivo el RSSI de las bandas ISM EU (433/868 MHz) para ver actividad RF. Solo recepcion, no transmite. Pentest fisico autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="rf_logger.png",
+)

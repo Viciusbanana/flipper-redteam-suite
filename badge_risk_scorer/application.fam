@@ -1,0 +1,13 @@
+App(
+    appid="badge_risk_scorer",
+    name="Badge Risk Scorer",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="badge_risk_scorer_app",
+    stack_size=4 * 1024,
+    fap_category="NFC",
+    fap_version="1.0",
+    fap_description="Acceso NFC/RFID: lee credencial, puntua riesgo y PoC (emular/clonar UID 125kHz; dump/MFKey32 via app NFC nativa). Gated por RoE_Guard. Pentest fisico autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="badge_risk_scorer.png",
+    # fap_icon_assets="images",
+)

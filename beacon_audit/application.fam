@@ -1,0 +1,12 @@
+App(
+    appid="beacon_audit",
+    name="Beacon Audit",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="beacon_audit_app",
+    stack_size=2 * 1024,
+    fap_category="WiFi",
+    fap_version="1.0",
+    fap_description="Auditoria pasiva de beacons Wi-Fi (SSIDs en el aire) via dev board ESP32 por UART. Solo escucha, no ataca. Requiere ESP32 compatible. Pentest autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="beacon_audit.png",
+)

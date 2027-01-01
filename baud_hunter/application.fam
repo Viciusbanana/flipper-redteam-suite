@@ -1,0 +1,12 @@
+App(
+    appid="baud_hunter",
+    name="Baud Hunter",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="baud_hunter_app",
+    stack_size=2 * 1024,
+    fap_category="Hardware",
+    fap_version="1.0",
+    fap_description="Autodetecta el baudrate de una linea serie (UART) escuchando en RX y midiendo bytes imprimibles por velocidad. Solo escucha. Pentest hardware autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="baud_hunter.png",
+)

@@ -1,0 +1,12 @@
+App(
+    appid="rf_sweep_logger",
+    name="RF Sweep Logger",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="rf_sweep_logger_app",
+    stack_size=3 * 1024,
+    fap_category="SubGHz",
+    fap_version="1.0",
+    fap_description="Barrido continuo de RSSI en bandas ISM EU y volcado a CSV en la carpeta de la auditoria. Solo recepcion. Pentest fisico autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="rf_sweep_logger.png",
+)

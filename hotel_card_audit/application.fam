@@ -1,0 +1,12 @@
+App(
+    appid="hotel_card_audit",
+    name="Hotel Card Audit",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="hotel_card_audit_app",
+    stack_size=3 * 1024,
+    fap_category="NFC",
+    fap_version="1.0",
+    fap_description="Auditoria de llaves de hotel: lee 125 kHz (LF) y clasifica, o lanza la app NFC nativa para analizar MIFARE 13.56. Solo lectura/analisis. Pentest fisico autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="hotel_card_audit.png",
+)

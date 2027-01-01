@@ -1,0 +1,12 @@
+App(
+    appid="field_notes",
+    name="Field Notes",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="field_notes_app",
+    stack_size=3 * 1024,
+    fap_category="Utilidades",
+    fap_version="1.0",
+    fap_description="Notas de campo del operador con sello de hora, guardadas en la carpeta de la auditoria (field_notes.txt). Teclado o notas rapidas. Pentest fisico autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="field_notes.png",
+)

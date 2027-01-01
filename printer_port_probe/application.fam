@@ -1,0 +1,12 @@
+App(
+    appid="printer_port_probe",
+    name="Printer Port Probe",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="printer_port_probe_app",
+    stack_size=2 * 1024,
+    fap_category="Hardware",
+    fap_version="1.0",
+    fap_description="Escucha una consola serie (impresoras, equipos de red, IoT) al baudrate elegido y muestra el banner/salida. Solo escucha. Pentest hardware autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="printer_port_probe.png",
+)

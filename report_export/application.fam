@@ -1,0 +1,12 @@
+App(
+    appid="report_export",
+    name="Report Export",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="report_export_app",
+    stack_size=3 * 1024,
+    fap_category="Utilidades",
+    fap_version="1.0",
+    fap_description="Consolida el engagement.log y las notas del cliente en un informe .md dentro de la carpeta de la auditoria. Pentest fisico autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="report_export.png",
+)

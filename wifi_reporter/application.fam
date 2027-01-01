@@ -1,0 +1,12 @@
+App(
+    appid="wifi_reporter",
+    name="WiFi Reporter",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="wifi_reporter_app",
+    stack_size=3 * 1024,
+    fap_category="WiFi",
+    fap_version="1.0",
+    fap_description="Vuelca a fichero la salida de escaneo Wi-Fi de la dev board ESP32 (UART) en la carpeta de la auditoria, para el informe. Solo escucha. Pentest autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="wifi_reporter.png",
+)

@@ -1,0 +1,12 @@
+App(
+    appid="scope_guard",
+    name="Scope Guard",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="scope_guard_app",
+    stack_size=2 * 1024,
+    fap_category="Utilidades",
+    fap_version="1.0",
+    fap_description="Panel de solo lectura del alcance autorizado (RoE): cliente, fase y familias PoC habilitadas. Avisa si hay fase ACTIVA. Pentest fisico autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="scope_guard.png",
+)

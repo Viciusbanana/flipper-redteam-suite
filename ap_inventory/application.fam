@@ -1,0 +1,12 @@
+App(
+    appid="ap_inventory",
+    name="AP Inventory",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="ap_inventory_app",
+    stack_size=2 * 1024,
+    fap_category="WiFi",
+    fap_version="1.0",
+    fap_description="Inventario pasivo de puntos de acceso Wi-Fi via dev board ESP32 (UART). Pide un escaneo y lista los AP. Solo escucha/scan, no ataca. Pentest autorizado.",
+    fap_author="Jose (Red Team)",
+    fap_icon="ap_inventory.png",
+)
