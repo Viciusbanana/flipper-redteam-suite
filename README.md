@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="RedTeam Suite for Flipper Zero" width="100%">
+<img src="assets/banner.png" alt="RedTeam Suite for Flipper Zero" width="100%">
 
 <br>
 
